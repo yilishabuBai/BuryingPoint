@@ -1,3 +1,5 @@
+
+
 # BuryingPoint
 
 采用代码埋点的数据埋点工具
@@ -33,7 +35,7 @@ npm run client
 
 开启web服务器，localhost:8000
 
-可访问 http://loacalhost:8000/
+可访问 http://localhost:8000/
 
 **编译**
 
